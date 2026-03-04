@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>flower's K.OHANA花と暮らす、毎日を。</title>
+
+  <!-- Font Awesome CDN -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Shippori+Mincho:wght@400;700&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="icon alternate" href="images/favicon.png" type="image/png">
+  <script src="https://kit.fontawesome.com/62ca5a38e4.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <header>
+    <div class="inner flex">
+      <a href="">
+        <img src="images/logo.svg" alt="ロゴflower's K.OHANA" class="logo">
+      </a>
+
+
+      <nav class="header-nav" aria-label="グローバルナビ">
+        <!-- ハンバーガーボタン -->
+        <button class="nav-toggle" type="button" aria-controls="global-menu" aria-expanded="false">
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="visually-hidden">メニューを開く</span>
+        </button>
+
+        <!-- 背景オーバーレイ -->
+        <div class="nav-overlay" data-nav-close></div>
+
+        <!-- メニュー本体 -->
+        <ul id="global-menu" class="header-menu flex" data-nav-menu>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#service">Service</a></li>
+          <li><a href="#order-flow">Order Flow</a></li>
+          <li><a href="#price">Price</a></li>
+          <li><a href="#profile">Profile</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li>
+            <a href="https://www.instagram.com/kuririnkururi/" aria-label="Instagramへ" target="_blank"
+              rel="noopener noreferrer">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+  <main>
+    <!-- ファーストビュー -->
+    <section id="hero" class="">
+      <div class="fv-inner">
+        <h1>花と暮らす、毎日を。</h1>
+        <p class="fv-subtitle">
+          フラワーアレンジメントと<br class="sp-only">花雑貨のオーダー制作・販売
+        </p>
+        <!-- <p class="fv-subtitle">想いをかたちに…。</p> -->
+        <a href="#contact" class="fv-contact-btn">
+          お問い合わせ
+        </a>
+      </div>
+    </section>
+
+    <!-- Aboutセクション -->
+    <section id="about">
+      <div class="inner">
+        <h2><img src="images/about-title.png" alt="About" class="title"></h2>
+
+
+        <div class="about-body">
+          <img src="images/about-img.png" alt="お花の作業風景" class="about-image js-reveal">
+          <p class="about-text js-reveal js-delay-1">
+            大切なお家時間をより充実させ、リラックスできる空間でお過ごしいただけますように。
+            <br>
+            ふと視界に入った花雑貨やアレンジメントフラワーでほっこりとしていただけたら……。<br>そんな思いを込めて一つ一つ丁寧にお作りしています。<br>あなたのイメージや空間の雰囲気に合ったお花達を見つけていただけたら幸いです。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galleryセクション -->
+    <section id="gallery">
+      <div class="inner">
+        <h2><img src="images/gallery-title.png" alt="Gallery" class="title"></h2>
+
+        <div class="gallery-inner">
+          <div class="gallery-bg"></div>
+          <div class="gallery-slider" id="js-gallery">
+
+            <!-- 左 -->
+            <button class="gallery-arrow gallery-arrow--prev" type="button" aria-label="前の画像">
+              <img src="images/orderflow-btn-left.png" alt="">
+            </button>
+
+            <!-- 右 -->
+            <button class="gallery-arrow gallery-arrow--next" type="button" aria-label="次の画像">
+              <img src="images/orderflow-btn-right.png" alt="">
+            </button>
+
+            <div class="gallery-viewport">
+              <ul class="gallery-track">
+                <li class="gallery-slide"><img src="images/gallery-img9.png" alt="季節のリース"></li>
+                <li class="gallery-slide"><img src="images/gallery-img7.png" alt="ハーバリウム"></li>
+                <li class="gallery-slide"><img src="images/gallery-img3.png" alt="ボックスフラワー"></li>
+                <li class="gallery-slide"><img src="images/gallery-img4.png" alt="フォトフレーム"></li>
+
+                <li class="gallery-slide"><img src="images/gallery-img10.png" alt="しめ縄飾り"></li>
+                <li class="gallery-slide"><img src="images/gallery-img5.png" alt="キャンドルフラワー"></li>
+                <li class="gallery-slide"><img src="images/gallery-img6.png" alt="クリスマスリース"></li>
+
+
+                <li class="gallery-slide"><img src="images/gallery-img1.png" alt=""></li>
+
+              </ul>
+            </div>
+            <!-- 追加：ドット -->
+            <div class="gallery-dots" id="js-gallery-dots" aria-label="ギャラリーのページ"></div>
+          </div>
+
+          <p class="gallery-text">
+            ギフトにもおすすめ。<br>
+            大切な人へ、<br>
+            あなたの気持ちが<br>
+            伝わる花雑貨やアレンジメントを<br class="pc-only">ご用意しています。
+          </p>
+          <img src="images/gallery-leaf.png" alt="葉っぱのイラスト" class="gallery-leaf">
+        </div>
+      </div>
+    </section>
+
+    <!-- Serviceセクション -->
+    <section id="service">
+      <div class="inner">
+        <h2><img src="images/service-title.png" alt="Service" class="title"></h2>
+
+        <div class="service-inner">
+
+          <div class="service-bg"></div>
+
+          <p class="service-text-1">
+            生花アレンジメント以外の作品は、<br>
+            「アーティフィシャルフラワー、ドライフラワー、プリザーブドフラワー」<br class="pc-only">などを使用し長く楽しんでいただける花雑貨としてお作りしています。
+          </p>
+          <div class="service-list">
+            <ul class="service-items">
+              <!-- <li>花雑貨</li> -->
+              <li>季節のリース</li>
+              <li>ハーバリウム</li>
+              <li>ボックスフラワー</li>
+              <li>フォトフレーム</li>
+              <li>スワッグ</li>
+              
+            </ul>
+            <ul class="service-items">
+              <li>アレンジメント</li>
+              <li>お正月飾り</li>
+              <li>ブーケ</li>
+              <li>コサージュ など</li>  
+              <li class="emphasis">生花アレンジメント＊</li>         
+            </ul>
+          </div>
+          <p class="service-text-2">
+            ＊生花アレンジメントは、生花を一番きれいな状態でお届けしたいため、ご相談の上、手渡しできる方のみお作りしています。
+            
+          </p>
+          <p class="service-text-3">制作期間：5〜10日程度（ご相談内容により前後します）</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Order-Flowセクション -->
+    <section id="order-flow">
+      <div class="inner">
+        <h2><img src="images/orderflow-title.png" alt="Order-Flow" class="title"></h2>
+
+
+        <!-- スライダー全体 -->
+        <div class="of-slider" aria-label="Order flow">
+          <!-- 左右ボタン（画像でもOK） -->
+          <button class="of-btn of-btn--prev" type="button" aria-label="前へ">
+            <img src="images/orderflow-btn-left.png" alt="">
+          </button>
+
+          <div class="of-viewport">
+            <div class="of-track">
+              <!-- slide 01 -->
+              <div class="of-slide">
+                <img src="images/orderflow-step01.png" alt="step 01" class="of-step">
+                <img src="images/orderflow-step01-img.png" alt="しめ縄飾りの写真" class="of-circle">
+                <p class="step-text">インスタで<br>最新の作品を見る</p>
+              </div>
+
+              <!-- slide 02 -->
+              <div class="of-slide">
+                <img src="images/orderflow-step02.png" alt="step 02" class="of-step">
+                <img src="images/orderflow-step02-img.png" alt="お問い合わせフォームのイラスト" class="of-circle">
+                <p class="step-text">お問い合わせフォーム</p>
+              </div>
+
+              <!-- slide 03 -->
+              <div class="of-slide">
+                <img src="images/orderflow-step03.png" alt="step 03" class="of-step">
+                <img src="images/orderflow-step03-img.png" alt="ヒアリングのイラスト" class="of-circle">
+                <p class="step-text">イメージと予算を<br>
+                  ヒアリング</p>
+              </div>
+
+              <!-- slide 04 -->
+              <div class="of-slide">
+                <img src="images/orderflow-step04.png" alt="step 04" class="of-step">
+                <img src="images/orderflow-step04-img.png" alt="制作・発送のイラスト" class="of-circle">
+                <p class="step-text">
+                  <span class="step-main">制作 → 引き渡し・配送</span>
+                  <span class="step-sub">「初めての方でも安心です」</span>
+                </p>
+              </div>
+            </div>
+          </div>
+          <button class="of-btn of-btn--next" type="button" aria-label="次へ">
+            <img src="images/orderflow-btn-right.png" alt="">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-gradient">
+      <!-- Priceセクション -->
+      <section id="price">
+        <div class="inner price-row">
+          <h2><img src="images/price-title.png" alt="Price" class="title"></h2>
+
+
+          <div class="price-right js-reveal js-delay-1">
+            <dl class="price-list">
+              <!-- <dt>花雑貨</dt>
+              <dd></dd> -->
+
+              <!-- <dt>・ハーバリウム　角瓶 大</dt>
+              <dd>¥3,850</dd>
+
+              <dt>　　　　　　　　角瓶 中</dt>
+              <dd>¥3,080</dd> -->
+              <dt>季節のリース</dt>
+              <dd>¥2,200〜</dd>
+
+              <dt>ハーバリウム</dt>
+              <dd>¥3,300〜</dd>
+
+              <dt>ボックスフラワー</dt>
+              <dd>¥3,300〜</dd>
+
+              <dt>フォトフレーム</dt>
+              <dd>¥3,300〜</dd>
+
+              <dt>スワッグ</dt>
+              <dd>￥2,750〜</dd>
+
+              <dt>アレンジメント</dt>
+              <dd>￥2,750〜</dd>
+
+              <dt>お正月飾り</dt>
+              <dd>￥2,750〜</dd>
+
+              <dt>ブーケ</dt>
+              <dd>¥8,800〜</dd>
+
+              <dt>コサージュ</dt>
+              <dd>¥3,300〜</dd>
+            </dl>
+            <p class="price-note">
+              <small>（表示価格はすべて税込です）</small>
+            </p>
+          </div>
+        </div>
+        <p class="price-note price-note--right">
+          <small>＊生花アレンジメントはご相談のうえ、3,300円（税込）〜お作りしております。</small>
+        </p>
+        <a href="#contact" class="price-contact-btn">
+          お問い合わせ
+        </a>
+      </section>
+
+
+      <!-- Profileセクション -->
+      <section id="profile">
+        <div class="inner profile-row">
+          <!-- SP用ヘッダー（タイトル＋写真） -->
+          <div class="profile-header sp-only">
+            <h2><img src="images/profile-title.png" alt="Profile" class="title"></h2>
+            <img src="images/profile-img.png" alt="クリさんの写真" class="profile-photo profile-photo--sp">
+          </div>
+
+          <!-- PC用タイトル（今まで通り） -->
+          <h2 class="pc-only"><img src="images/profile-title.png" alt="Profile" class="title"></h2>
+
+          <div class="profile-right js-reveal js-delay-1">
+            <!-- PC用写真（今まで通り） -->
+            <img src="images/profile-img.png" alt="クリさんの写真" class="profile-photo pc-only">
+
+            <h3 class="profile-name">KURI</h3>
+
+            <div class="profile-career">
+              <p class="profile-message1">お花との出会いは21歳で始めた生花です。<br>お花に触れる楽しさや没頭できる時間が好きで、<br
+                  class="pc-only">気が付けば40年お花に携わってきました。
+                <br>　　　　
+                <br>35歳でアレンジメントフラワーのスクールにて基礎から学び、フラワーコーディネイションマスターコースを修了 。<br>その後、植物雑貨クリエイター資格を取得し、
+                <br class="pc-only">アレンジメントフラワーや花雑貨の制作・販売を開始しました。
+              </p>
+            </div>
+            <p class="profile-message2">
+              花のある暮らしが<br class="sp-only">毎日を優しく癒してくれる、
+            </p>
+            <p class="profile-message2">
+              そして元気をくれる、<br class="sp-only">そんな想いでお作りしています。
+            </p>
+            <img src="images/profile-leaf.png" alt="葉っぱのイラスト" class="profile-leaf">
+          </div>
+        </div>
+      </section>
+
+
+      <!-- Instagramセクション -->
+      <section id="instagram">
+        <div class="inner">
+          <h2><img src="images/instagram-title.png" alt="Instagram" class="title"></h2>
+
+
+          <div class="instagram-gallery">
+            <img src="images/instagram-img1.png" alt="インスタグラムのキャンドル写真" class="instagram-photo">
+            <img src="images/instagram-img2.png" alt="インスタグラムのリース写真" class="instagram-photo">
+            <img src="images/instagram-img3.png" alt="インスタグラムのハーバリウム写真" class="instagram-photo">
+          </div>
+          <div class="instagram-more">
+            <p class="instagram-more-text">もっと見る　⇀</p>
+            <a href="https://www.instagram.com/kuririnkururi/" class="instagram-more-link" aria-label="Instagramへ"
+              target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+
+
+    <!-- Contactセクション -->
+    <section id="contact">
+      <div class="inner contact-inner">
+
+        <h2><img src="images/contact-title.png" alt="Contact" class="title"></h2>
+
+        <div class="contact-lead">
+          <p class="contact-lead__main">お問い合わせフォーム</p>
+          <p class="contact-lead__sub">以下を記入の上送信してください</p>
+          <p class="contact-lead__required">＊必須</p>
+        </div>
+
+        <form class="contact-form"
+          action="https://docs.google.com/forms/d/e/1FAIpQLScoZGna8VCSMMJajTXKPVJ8bItbrKhWFI5AltBSEGFIrkgHUg/formResponse"
+          method="POST" target="hidden_iframe" onsubmit="submitted=true;">
+
+          <!-- お名前 -->
+          <div class="form-item">
+            <label class="form-label">お名前 <span class="req">*</span></label>
+            <input class="form-input" type="text" name="entry.391180168" required>
+          </div>
+
+          <!-- メールアドレス -->
+          <div class="form-item">
+            <label class="form-label">メールアドレス <span class="req">*</span></label>
+            <input class="form-input" type="email" name="entry.2132018232" required>
+          </div>
+
+          <!-- 電話番号 -->
+          <div class="form-item">
+            <label class="form-label">電話番号 </label>
+            <input class="form-input" type="tel" name="entry.2094833173" required>
+          </div>
+
+          <!-- 注文内容 -->
+          <div class="form-item">
+            <label class="form-label">ご注文内容</label>
+            <textarea class="form-textarea" name="entry.140404120" rows="4"></textarea>
+          </div>
+
+          <!-- 希望予算 -->
+          <div class="form-item">
+            <label class="form-label">ご希望予算</label>
+            <input class="form-input" type="text" name="entry.931870492">
+          </div>
+
+          <!-- 送信ボタン -->
+          <button class="form-submit" type="submit">送　信</button>
+
+        </form>
+
+        <!-- 画面遷移させないためのiframe -->
+        <iframe name="hidden_iframe" style="display:none;"></iframe>
+
+        <!-- 送信完了メッセージ -->
+        <p class="thanks-message" style="display:none;">
+          送信ありがとうございました。折り返しご連絡いたします。
+        </p>
+      </div>
+    </section>
+  </main>
+  <a href="#hero" class="to-top" aria-label="トップへ戻る">
+    <i class="fa-solid fa-chevron-up"></i>
+  </a>
+
+  <!-- フッター -->
+  <footer class="footer-bar" id="footer">
+    <div class="footer-inner">
+      <!-- 左：ロゴ -->
+      <a href="#hero" class="footer-brand" aria-label="トップへ戻る">
+        <img src="images/logo.svg" alt="flower's K.OHANA" class="footer-logo">
+      </a>
+
+      <!-- 右：連絡先 -->
+      <div class="footer-contact">
+        <a class="footer-mail" href="mailto:k.ohana@gmail.com">k.ohana@gmail.com</a>
+        <!-- <a class="footer-tel" href="tel:0312345678">03-1234-5678</a> -->
+      </div>
+    </div>
+
+    <!-- 下：コピーライト（画像に無いけど追加） -->
+    <small class="footer-copy">© 2026 flower's K.OHANA All Rights Reserved.</small>
+  </footer>
+
+
+  <!-- JSまとめ -->
+  <script src="js/main.js"></script>
+</body>
+
+</html>
